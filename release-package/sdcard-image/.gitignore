@@ -1,0 +1,14 @@
+*
+!*/
+!.gitignore
+!README.md
+!.gitkeep
+!apps/**/*.papp
+!apps/**/icon.png
+!config/gamepads.txt
+!config/pads/*.png
+!config/pads/*.txt
+!fonts/*.efnt
+!fonts/editor-font-license.txt
+!roms/**/.gitkeep
+!saves/**/.gitkeep
